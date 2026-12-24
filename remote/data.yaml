@@ -1,0 +1,10 @@
+path: /home/whu/disk3/christmas_work/head_pose
+train: images/train
+val: images/val
+
+names:
+  0: head
+
+kpt_shape: [3, 3]
+flip_idx: [1, 0, 2]
+kpt_oks_sigmas: [0.1, 0.1, 0.1]

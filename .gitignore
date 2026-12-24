@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.venv*/
+venv/
+
+# 数据与训练产物
+data/
+runs/
+output/
+scratch/
+logs/
+*.log
+*.tar
+*.tar.gz
+*.7z
+*.zip
+
+# 训练权重与中间模型（保留开源发布的最终 checkpoint 与 GGUF 推理模型）
+models/*
+!models/christmas-head-pose.pt
+!models/gguf/
+!models/gguf/*.gguf
+
+# 训练 / 远端辅助配置
+remote/__pycache__/
+tools/__pycache__/
+
+# IDE / 系统文件
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
